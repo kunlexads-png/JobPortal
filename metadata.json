@@ -1,0 +1,8 @@
+{
+  "name": "Job Portal",
+  "description": "A comprehensive full-stack Job Portal with an AI Career Assistant, dashboard analytics, search engines, and roles for seekers, employers, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
